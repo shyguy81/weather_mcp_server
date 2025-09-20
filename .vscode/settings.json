@@ -1,0 +1,9 @@
+{
+    "chat.mcp.serverSampling": {
+        "weather_mcp_server/.vscode/mcp.json: my-mcp-server-11600896": {
+            "allowedModels": [
+                "copilot/gpt-4.1"
+            ]
+        }
+    }
+}
